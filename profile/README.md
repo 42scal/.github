@@ -1,1 +1,1 @@
-# Welcome to 42 SCAL
+# Welcome to 42SCAL - Silicon & Computer Architecture Labs!
